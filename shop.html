@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Shop Meadow's live Meadow Menu Pro inventory for pickup and delivery."
+    />
+    <title>Meadow Menu | Meadow Menu Pro Demo</title>
+    <script type="module" crossorigin src="/meadow-menu-pro-demo/assets/main-BdNIuUsh.js"></script>
+    <link rel="stylesheet" crossorigin href="/meadow-menu-pro-demo/assets/main-BHKLSF-X.css">
+  </head>
+  <body class="shop-body">
+    <header class="site-header" id="site-header">
+      <a class="brand" href="./" aria-label="Meadow home">
+        <img src="/meadow-menu-pro-demo/assets/meadow-logo.svg" alt="Meadow" />
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="./#deals">Deals</a>
+        <a href="./#collections">Collections</a>
+        <a href="./#visit">Visit</a>
+        <a href="shop.html" aria-current="page">Shop</a>
+      </nav>
+      <a class="header-cta" href="shop.html?meadowQuery=menu%3Dpickup">
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M6 9h12l-1 10H7L6 9Z" />
+          <path d="M9 9a3 3 0 0 1 6 0" />
+        </svg>
+        Shop
+      </a>
+    </header>
+
+    <main class="shop-main">
+      <section class="menu-hero section-pad">
+        <div>
+          <h1>Meadow Menu</h1>
+          <p>Live inventory, daily deals, pickup, and delivery in one Meadow-powered menu.</p>
+        </div>
+        <div class="menu-actions" aria-label="Menu mode">
+          <a class="button button-primary small-button" href="shop.html?meadowQuery=menu%3Dpickup">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M6 9h12l-1 10H7L6 9Z" />
+              <path d="M9 9a3 3 0 0 1 6 0" />
+            </svg>
+            Pickup
+          </a>
+          <a class="button button-secondary small-button" href="shop.html?meadowQuery=menu%3Ddelivery">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M4 15V8h10v7" />
+              <path d="M14 10h3l3 3v2h-6" />
+              <circle cx="7" cy="17" r="2" />
+              <circle cx="17" cy="17" r="2" />
+            </svg>
+            Delivery
+          </a>
+          <a class="button button-secondary small-button" href="./#deals">Deals</a>
+        </div>
+      </section>
+
+      <section class="embedded-menu-shell" aria-label="Meadow menu">
+        <script
+          src="https://embed-demo.getmeadow.com/assets/embed.js"
+          data-organization-id="73"
+          data-scroll-offset-element="#site-header"
+        ></script>
+      </section>
+    </main>
+  </body>
+</html>
