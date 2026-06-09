@@ -15,7 +15,7 @@ carouselSlots.forEach((slot) => {
   script.dataset.organizationId = "73";
   script.dataset.collectionType = slot.dataset.collectionType;
   script.dataset.collectionId = slot.dataset.collectionId;
-  script.dataset.baseMenuUrl = new URL("/shop.html", window.location.origin).href;
+  script.dataset.baseMenuUrl = new URL("shop.html", window.location.href).href;
   script.async = false;
   script.onerror = () => slot.classList.add("is-failed");
 
